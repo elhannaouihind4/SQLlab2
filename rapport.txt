@@ -1,0 +1,7 @@
+Rapport sur les Contraintes d'Intégrité
+
+
+Les contraintes implémentées assurent la cohérence des données et préviennent les anomalies. Les clés primaires garantissent l'unicité des entités. Les clés étrangères avec ON DELETE RESTRICT protègent l'intégrité référentielle en interdisant la suppression d'auteurs référencés, tandis que ON UPDATE CASCADE synchronise les modifications. La contrainte CHECK valide la cohérence temporelle des dates d'emprunt, essentielle pour éviter les conflits. L'option NULL pour date_fin modélise correctement les prêts en cours.
+L'unicité des emails prévient les doublons d'abonnés. Les index stratégiques (idx_disponible, idx_date_fin) optimisent les requêtes fréquentes : recherche de livres disponibles et détection des retards. Le moteur InnoDB assure la gestion transactionnelle pour les opérations simultanées.
+
+Ces mécanismes combinés éliminent les risques de corruption de données, assurent le respect des règles métier et améliorent les performances. Le système résultant est robuste, fiable et adapté aux besoins spécifiques d'une bibliothèque scolaire, où la précision des données et la rapidité d'accès sont critiques.
